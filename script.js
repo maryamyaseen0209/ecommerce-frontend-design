@@ -35,8 +35,6 @@ window.addEventListener('DOMContentLoaded', () => {
 
 
 
-
-
 /*WEB-LISTVIEW html PAGE */
 /*expand less*/
 document.addEventListener("DOMContentLoaded", function () {
