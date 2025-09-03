@@ -69,15 +69,13 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     filterTagsContainer.innerHTML = ''; // Clear all tags
-    // ... rest of your code
-
+   
 
 
 
     // Get all checked checkboxes and radios in sidebar
     const checkedInputs = document.querySelectorAll('.sidebar input[type="checkbox"]:checked, .sidebar input[type="radio"]:checked');
     checkedInputs.forEach(input => {
-      // Don't add "Any" radio for condition if you don't want it as a tag
       if (input.id === "any") return;
 
       const tag = document.createElement('span');
@@ -98,12 +96,12 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // Listen for changes on all sidebar checkboxes and radios
+  // event listener for changes on all sidebar checkboxes and radios
   document.querySelectorAll('.sidebar input[type="checkbox"], .sidebar input[type="radio"]').forEach(input => {
     input.addEventListener('change', updateFilterTags);
   });
 
-  // Listen for "Clear All Filter" button
+  // evet Listener for "Clear All Filter" button
   const clearBtn = document.querySelector('.filters button');
   if (clearBtn) {
     clearBtn.addEventListener('click', function () {
